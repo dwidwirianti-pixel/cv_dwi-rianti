@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dwi Rianti | Curriculum Vitae</title>
+
+    <link rel="stylesheet" href="navbarcv.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Dwi Rianti</div>
+
+        <ul class="nav-links">
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#skill">Skill</a></li>
+        </ul>
+    </nav>
+
+    <!-- Tombol Dark Mode -->
+    <button class="dark-btn" onclick="toggleMode()">
+        🌙 Dark Mode
+    </button>
+
+    <!-- Jam Digital -->
+    <div id="clock"></div>
+
+    <!-- Motivasi -->
+    <div class="quote">
+        "Kesuksesan adalah hasil dari usaha yang dilakukan setiap hari."
+    </div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+
+            <img src="dwi r.jpeg"
+                 alt="Foto Dwi Rianti"
+                 class="profile-img">
+
+            <div class="header-text">
+                <h1>Dwi Rianti</h1>
+                <p>
+                    Mahasiswa Informatika |
+                    UIN Sultan Maulana Hasanuddin Banten
+                </p>
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <!-- Profil -->
+            <div class="card" id="profil">
+
+                <h2>Profil</h2>
+
+                <div class="social">
+
+                    <a href="https://instagram.com/_d_wrnttt"
+                       target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="mailto:dwidwirianti@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                    <a href="tel:+6287841904299">
+                        <i class="fas fa-phone"></i>
+                    </a>
+
+                </div>
+
+                <p>
+                    Saya adalah mahasiswa aktif Program Studi Informatika
+                    Fakultas Sains dan Teknologi UIN Sultan Maulana
+                    Hasanuddin Banten. Memiliki kemampuan beradaptasi
+                    dengan cepat, disiplin, bertanggung jawab, dan mampu
+                    bekerja secara individu maupun tim.
+                </p>
+
+            </div>
+
+            <!-- Kontak -->
+            <div class="card" id="kontak">
+
+                <h2>Kontak</h2>
+
+                <div class="contact">
+                    <p>📞 +62 878-4190-4299</p>
+                    <p>✉️ dwidwirianti@gmail.com</p>
+                    <p>📷 @_d_wrnttt</p>
+                </div>
+
+            </div>
+
+            <!-- Pendidikan -->
+            <div class="card" id="pendidikan">
+
+                <h2>Pendidikan</h2>
+
+                <p><strong>UIN Sultan Maulana Hasanuddin Banten</strong></p>
+                <p>S1 Informatika (2025 - Sekarang)</p>
+
+                <br>
+
+                <p><strong>SMK Negeri 1 Bayah</strong></p>
+                <p>Teknik Komputer dan Jaringan (2022 - 2025)</p>
+
+                <br>
+
+                <p><strong>SMP Negeri 2 Panggarangan</strong></p>
+                <p>2019 - 2022</p>
+
+                <br>
+
+                <p><strong>SD Negeri 3 Mekarjaya</strong></p>
+                <p>2013 - 2019</p>
+
+            </div>
+
+            <!-- Pengalaman -->
+            <div class="card" id="pengalaman">
+
+                <h2>Pengalaman</h2>
+
+                <ul>
+                    <li>Magang DISKOMINFO Provinsi Banten.</li>
+                    <li>Peraih Medali Emas Bahasa Indonesia pada ajang OSBAN.</li>
+                    <li>Volunteer kegiatan MUBES FKBM KIP-K.</li>
+                    <li>Pengurus FKBM KIP-K.</li>
+                    <li>Koorfak Fakultas Sains dan Teknologi.</li>
+                    <li>Anggota HMPS Informatika.</li>
+                </ul>
+
+            </div>
+
+            <!-- Skill -->
+            <div class="card skill-card" id="skill">
+
+                <h2>Keterampilan</h2>
+
+                <div class="skill-bar">
+                    <div class="skill-name">Microsoft Word</div>
+                    <div class="bar">
+                        <div class="fill" style="width:90%"></div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-name">Microsoft Excel</div>
+                    <div class="bar">
+                        <div class="fill" style="width:80%"></div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-name">Komunikasi</div>
+                    <div class="bar">
+                        <div class="fill" style="width:85%"></div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-name">HTML & CSS</div>
+                    <div class="bar">
+                        <div class="fill" style="width:75%"></div>
+            </div>
+            <!-- Galeri -->
+            <div class="card gallery-card">
+                <h2>Galeri Kegiatan</h2>
+                <div class="gallery">
+                    <img src="koorfak5.jpeg" alt="Kegiatan 1">
+                    <img src="koorfak2.jpeg" alt="Kegiatan 2">
+                    <img src="koorfak6.jpeg" alt="Kegiatan 3">
+                </div>
+
+        <footer>
+            © 2026 | CV Dwi Rianti
+        </footer>
+
+    </div>
+
+    <script>
+
+        function toggleMode() {
+            document.body.classList.toggle("dark");
+        }
+
+        setInterval(() => {
+            document.getElementById("clock").innerHTML =
+            new Date().toLocaleTimeString();
+        }, 1000);
+
+    </script>
+
+</body>
+</html>
+```
+
+
